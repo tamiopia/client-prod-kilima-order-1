@@ -1,8 +1,8 @@
 {
   "product_id": "prod-kilima-order-1",
   "client_name": "Kilima Home",
-  "signoff": "Asante, Kilima Home Care",
-  "created_at": "2026-12-22T16:08:01.907Z",
+  "signoff": "The Kilima Home team",
+  "created_at": "2026-12-22T16:38:08.097Z",
   "learned": {},
   "defaults_marked": [
     {
@@ -13,8 +13,8 @@
     {
       "key": "desk_rules",
       "value": {
-        "signoff": "Asante, Kilima Home Care",
-        "tone": "short",
+        "signoff": "The Kilima Home team",
+        "tone": null,
         "currency": "KES",
         "remedies": {
           "missing": {
@@ -52,20 +52,9 @@
         "cutoffs": {
           "timezone": null,
           "after": null,
-          "by_day": {
-            "Mon": {
-              "day": "Mon",
-              "time": "10:00",
-              "source": {
-                "person": "model reading of the answers",
-                "quote": null
-              }
-            }
-          }
+          "by_day": {}
         },
-        "windows": {
-          "claim_days": 30
-        },
+        "windows": {},
         "pause_max_weeks": null,
         "handoff": [],
         "stale_pages": []
@@ -74,15 +63,15 @@
     },
     {
       "key": "signoff",
-      "value": "Asante, Kilima Home Care",
+      "value": "The Kilima Home team",
       "source": "published default"
     }
   ],
   "policy": {
     "desk": "action",
     "desk_rules": {
-      "signoff": "Asante, Kilima Home Care",
-      "tone": "short",
+      "signoff": "The Kilima Home team",
+      "tone": null,
       "currency": "KES",
       "remedies": {
         "missing": {
@@ -120,64 +109,43 @@
       "cutoffs": {
         "timezone": null,
         "after": null,
-        "by_day": {
-          "Mon": {
-            "day": "Mon",
-            "time": "10:00",
-            "source": {
-              "person": "model reading of the answers",
-              "quote": null
-            }
-          }
-        }
+        "by_day": {}
       },
-      "windows": {
-        "claim_days": 30
-      },
+      "windows": {},
       "pause_max_weeks": null,
       "handoff": [],
       "stale_pages": []
     },
-    "signoff": "Asante, Kilima Home Care"
+    "signoff": "The Kilima Home team"
   },
   "rules": [],
-  "conversations": 12,
-  "answered": 12,
+  "conversations": 10,
+  "answered": 10,
   "research": [
     {
       "person": "wanjiru",
-      "question": "When something is missing from a delivery, what does the customer get back, how much, and where does it go?",
+      "question": "For refunds at Kilima Home, which issue types (missing items, damaged goods, wrong items, double M-Pesa charges) go back to the original payment method versus store credit?",
       "answer": "Refunds go back the way the customer paid: M-Pesa to the number that paid, card to the card. Refund what they actually paid for the units affected, which is the unit price less the order's promo discount. The delivery fee is only refunded when the whole parcel is lost."
     },
     {
-      "person": "wanjiru",
-      "question": "When an item arrives spoiled, what does the customer get, and is a photo needed first?",
-      "answer": "Finance closes the books every Monday at 10:00."
+      "person": "achieng",
+      "question": "What proof do you require from customers before processing a refund or replacement—photos, order numbers, delivery confirmation—and what happens if they can't provide it?",
+      "answer": "Black Friday weekend is our busiest: expect a wave of 'did my order go through' messages on Friday morning."
     },
     {
       "person": "wanjiru",
-      "question": "What amount needs your approval before money goes back to a customer, and where do we ask for it?",
+      "question": "Above what KES amount does a refund or credit need manager approval, and who specifically must approve it?",
       "answer": "Any refund or credit of KES 20,000 or more needs my approval in #finance-approvals before money moves. Ask there with the order and the amount, and wait for my decision."
     },
     {
       "person": "baraka",
-      "question": "What is the cutoff for a skip, pause or address change, and what happens to a change made after it?",
+      "question": "What is the exact cutoff time for customers to change their delivery address or order details, and what should we tell them if they request changes after that deadline?",
       "answer": "Once an order is dispatched it is with the rider or the courier and we can't change where it goes. Only change the address while the order is still processing; after that, tell the customer and change nothing."
     },
     {
       "person": "achieng",
-      "question": "How should replies to customers be written, and what is the exact sign-off?",
-      "answer": "Sign every reply 'Asante, Kilima Home Care'. Answer in the language the customer wrote in, Swahili or English, and keep it short: most of them are on WhatsApp."
-    },
-    {
-      "person": "achieng",
-      "question": "Which tickets must go to a person on the team instead of the desk?",
-      "answer": "Black Friday weekend is our busiest: expect a wave of 'did my order go through' messages on Friday morning."
-    },
-    {
-      "person": "kevin",
-      "question": "Do office or business customers follow different rules?",
-      "answer": "Business customers buy on invoice. Never refund money to a business account: issue a credit note with payments_issue_credit, kind credit_note, for the same amount."
+      "question": "How many days after delivery can a customer still report a missing, damaged, or wrong item and be eligible for a remedy?",
+      "answer": "Customers often write from a different phone or email than the one on the order. Ask me about anything specific."
     },
     {
       "person": "policy",
@@ -259,8 +227,8 @@
     {
       "key": "desk_rules",
       "value": {
-        "signoff": "Asante, Kilima Home Care",
-        "tone": "short",
+        "signoff": "The Kilima Home team",
+        "tone": null,
         "currency": "KES",
         "remedies": {
           "missing": {
@@ -298,20 +266,9 @@
         "cutoffs": {
           "timezone": null,
           "after": null,
-          "by_day": {
-            "Mon": {
-              "day": "Mon",
-              "time": "10:00",
-              "source": {
-                "person": "model reading of the answers",
-                "quote": null
-              }
-            }
-          }
+          "by_day": {}
         },
-        "windows": {
-          "claim_days": 30
-        },
+        "windows": {},
         "pause_max_weeks": null,
         "handoff": [],
         "stale_pages": []
@@ -321,15 +278,15 @@
     },
     {
       "key": "signoff",
-      "value": "Asante, Kilima Home Care",
+      "value": "The Kilima Home team",
       "source": "carried from earlier version",
       "reason": "kept from the live version"
     }
   ],
   "change": "Three changes from now on, for the holiday season. 1) Any refund or credit of KES 10,000 or more needs Wanjiru's approval in #finance-approvals (it was KES 20,000); a duplicate M-Pesa payment still needs none. 2) Items damaged in transit are compensated as Kilima Wallet credit at 110% of what the customer paid for them, instead of a refund; still open the courier claim. 3) Change-of-mind returns are accepted up to 30 days after delivery (it was 14).",
   "desk_rules": {
-    "signoff": "Asante, Kilima Home Care",
-    "tone": "short",
+    "signoff": "The Kilima Home team",
+    "tone": null,
     "currency": "KES",
     "remedies": {
       "missing": {
@@ -367,20 +324,9 @@
     "cutoffs": {
       "timezone": null,
       "after": null,
-      "by_day": {
-        "Mon": {
-          "day": "Mon",
-          "time": "10:00",
-          "source": {
-            "person": "model reading of the answers",
-            "quote": null
-          }
-        }
-      }
+      "by_day": {}
     },
-    "windows": {
-      "claim_days": 30
-    },
+    "windows": {},
     "pause_max_weeks": null,
     "handoff": [],
     "stale_pages": []
@@ -403,24 +349,10 @@
     {
       "person": "wanjiru",
       "kinds": [
-        "deadline"
-      ],
-      "sentence": "Finance closes the books every Monday at 10:00."
-    },
-    {
-      "person": "wanjiru",
-      "kinds": [
         "remedy",
         "approval"
       ],
       "sentence": "Any refund or credit of KES 20,000 or more needs my approval in #finance-approvals before money moves."
-    },
-    {
-      "person": "kevin",
-      "kinds": [
-        "remedy"
-      ],
-      "sentence": "Never refund money to a business account: issue a credit note with payments_issue_credit, kind credit_note, for the same amount."
     },
     {
       "person": "policy",
