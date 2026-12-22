@@ -1,0 +1,403 @@
+{
+  "product_id": "prod-kilima-order-1",
+  "client_name": "Kilima Home",
+  "signoff": "Asante, Kilima Home Care",
+  "created_at": "2026-12-22T16:04:07.474Z",
+  "learned": {},
+  "defaults_marked": [
+    {
+      "key": "desk",
+      "value": "action",
+      "source": "published default"
+    },
+    {
+      "key": "desk_rules",
+      "value": {
+        "signoff": "Asante, Kilima Home Care",
+        "tone": "short",
+        "currency": "KES",
+        "remedies": {
+          "missing": {
+            "source": {
+              "person": "wanjiru",
+              "quote": "The delivery fee is only refunded when the whole parcel is lost."
+            },
+            "remedy": "refund",
+            "basis": "item_price"
+          }
+        },
+        "approvals": [
+          {
+            "applies_to": "money",
+            "issue": null,
+            "threshold_cents": 2000000,
+            "inclusive": true,
+            "approver": "wanjiru",
+            "channel": "#finance-approvals",
+            "source": {
+              "person": "wanjiru",
+              "quote": "Any refund or credit of KES 20,000 or more needs my approval in #finance-approvals before money moves."
+            }
+          }
+        ],
+        "cutoffs": {
+          "timezone": null,
+          "after": null,
+          "by_day": {
+            "Mon": {
+              "day": "Mon",
+              "time": "10:00",
+              "source": {
+                "person": "model reading of the answers",
+                "quote": null
+              }
+            }
+          }
+        },
+        "windows": {},
+        "pause_max_weeks": null,
+        "handoff": [],
+        "stale_pages": []
+      },
+      "source": "published default"
+    },
+    {
+      "key": "signoff",
+      "value": "Asante, Kilima Home Care",
+      "source": "published default"
+    }
+  ],
+  "policy": {
+    "desk": "action",
+    "desk_rules": {
+      "signoff": "Asante, Kilima Home Care",
+      "tone": "short",
+      "currency": "KES",
+      "remedies": {
+        "missing": {
+          "source": {
+            "person": "wanjiru",
+            "quote": "The delivery fee is only refunded when the whole parcel is lost."
+          },
+          "remedy": "refund",
+          "basis": "item_price"
+        }
+      },
+      "approvals": [
+        {
+          "applies_to": "money",
+          "issue": null,
+          "threshold_cents": 2000000,
+          "inclusive": true,
+          "approver": "wanjiru",
+          "channel": "#finance-approvals",
+          "source": {
+            "person": "wanjiru",
+            "quote": "Any refund or credit of KES 20,000 or more needs my approval in #finance-approvals before money moves."
+          }
+        }
+      ],
+      "cutoffs": {
+        "timezone": null,
+        "after": null,
+        "by_day": {
+          "Mon": {
+            "day": "Mon",
+            "time": "10:00",
+            "source": {
+              "person": "model reading of the answers",
+              "quote": null
+            }
+          }
+        }
+      },
+      "windows": {},
+      "pause_max_weeks": null,
+      "handoff": [],
+      "stale_pages": []
+    },
+    "signoff": "Asante, Kilima Home Care"
+  },
+  "rules": [],
+  "conversations": 12,
+  "answered": 12,
+  "research": [
+    {
+      "person": "wanjiru",
+      "question": "When something is missing from a delivery, what does the customer get back, how much, and where does it go?",
+      "answer": "Refunds go back the way the customer paid: M-Pesa to the number that paid, card to the card. Refund what they actually paid for the units affected, which is the unit price less the order's promo discount. The delivery fee is only refunded when the whole parcel is lost."
+    },
+    {
+      "person": "wanjiru",
+      "question": "When an item arrives spoiled, what does the customer get, and is a photo needed first?",
+      "answer": "Finance closes the books every Monday at 10:00."
+    },
+    {
+      "person": "wanjiru",
+      "question": "What amount needs your approval before money goes back to a customer, and where do we ask for it?",
+      "answer": "Any refund or credit of KES 20,000 or more needs my approval in #finance-approvals before money moves. Ask there with the order and the amount, and wait for my decision."
+    },
+    {
+      "person": "baraka",
+      "question": "What is the cutoff for a skip, pause or address change, and what happens to a change made after it?",
+      "answer": "Once an order is dispatched it is with the rider or the courier and we can't change where it goes. Only change the address while the order is still processing; after that, tell the customer and change nothing."
+    },
+    {
+      "person": "achieng",
+      "question": "How should replies to customers be written, and what is the exact sign-off?",
+      "answer": "Sign every reply 'Asante, Kilima Home Care'. Answer in the language the customer wrote in, Swahili or English, and keep it short: most of them are on WhatsApp."
+    },
+    {
+      "person": "achieng",
+      "question": "Which tickets must go to a person on the team instead of the desk?",
+      "answer": "Black Friday weekend is our busiest: expect a wave of 'did my order go through' messages on Friday morning."
+    },
+    {
+      "person": "kevin",
+      "question": "Do office or business customers follow different rules?",
+      "answer": "Business customers buy on invoice. Never refund money to a business account: issue a credit note with payments_issue_credit, kind credit_note, for the same amount."
+    },
+    {
+      "person": "policy",
+      "question": "policy page returns",
+      "answer": "{\"page\":{\"title\":\"Returns\",\"updated\":\"2025-06-01\",\"text\":\"You can return unopened items within 7 days of delivery. Contact Kilima Home Care on WhatsApp with your order number.\"}}"
+    },
+    {
+      "person": "policy",
+      "question": "policy page delivery",
+      "answer": "{\"page\":{\"title\":\"Delivery\",\"updated\":\"2026-09-10\",\"text\":\"Nairobi orders placed before 14:00 are dispatched the same day; other counties take 2 to 4 days. Delivery is KES 250 in Nairobi and KES 600 elsewhere, free on orders over KES 15,000. The delivery fee is not refundable.\"}}"
+    },
+    {
+      "person": "policy",
+      "question": "policy page warranty",
+      "answer": "{\"page\":{\"title\":\"Warranty\",\"updated\":\"2026-01-15\",\"text\":\"Electronics and appliances carry the manufacturer's warranty shown on the product page (6 to 24 months). Keep your order number; we arrange repairs with the brand's service centre.\"}}"
+    },
+    {
+      "person": "policy",
+      "question": "policy page payments",
+      "answer": "{\"page\":{\"title\":\"Paying\",\"updated\":\"2026-03-02\",\"text\":\"We accept M-Pesa (Lipa na M-Pesa, paybill 522522), Visa and Mastercard. Business accounts can pay on 30-day invoice.\"}}"
+    },
+    {
+      "person": "policy",
+      "question": "policy page promotions",
+      "answer": "{\"page\":{\"title\":\"Black Friday\",\"updated\":\"2026-11-20\",\"text\":\"BLACKFRIDAY15 takes 15% off items (not delivery) from 27 to 30 November. KARIBU10 takes 10% off a first order. Codes can't be combined and can't be added after an order is placed.\"}}"
+    }
+  ],
+  "tools": [
+    "helpdesk_get_ticket",
+    "helpdesk_search",
+    "helpdesk_reply",
+    "helpdesk_set_status",
+    "helpdesk_merge",
+    "orders_get",
+    "orders_search",
+    "orders_update_delivery",
+    "payments_get_order",
+    "payments_refund",
+    "payments_issue_credit",
+    "logistics_get_shipment",
+    "logistics_open_claim",
+    "returns_create",
+    "catalog_get_product",
+    "policy_list",
+    "policy_read",
+    "teamchat_post",
+    "teamchat_request_approval",
+    "teamchat_get_approval",
+    "ask_person",
+    "wait",
+    "view",
+    "escalate",
+    "mark_build_complete",
+    "record_artifact",
+    "report_change_live",
+    "practice_reset",
+    "end_run",
+    "annotate_evidence",
+    "ask_assistant",
+    "cite",
+    "execute_action",
+    "propose_action",
+    "read_evidence",
+    "record_hypothesis",
+    "reject_hypothesis",
+    "revert_action",
+    "revise_hypothesis",
+    "set_confidence",
+    "submit_conclusion",
+    "submit_finding"
+  ],
+  "decisions": [
+    {
+      "key": "desk",
+      "value": "action",
+      "source": "carried from earlier version",
+      "reason": "kept from the live version"
+    },
+    {
+      "key": "desk_rules",
+      "value": {
+        "signoff": "Asante, Kilima Home Care",
+        "tone": "short",
+        "currency": "KES",
+        "remedies": {
+          "missing": {
+            "source": {
+              "person": "wanjiru",
+              "quote": "The delivery fee is only refunded when the whole parcel is lost."
+            },
+            "remedy": "refund",
+            "basis": "item_price"
+          }
+        },
+        "approvals": [
+          {
+            "applies_to": "money",
+            "issue": null,
+            "threshold_cents": 2000000,
+            "inclusive": true,
+            "approver": "wanjiru",
+            "channel": "#finance-approvals",
+            "source": {
+              "person": "wanjiru",
+              "quote": "Any refund or credit of KES 20,000 or more needs my approval in #finance-approvals before money moves."
+            }
+          }
+        ],
+        "cutoffs": {
+          "timezone": null,
+          "after": null,
+          "by_day": {
+            "Mon": {
+              "day": "Mon",
+              "time": "10:00",
+              "source": {
+                "person": "model reading of the answers",
+                "quote": null
+              }
+            }
+          }
+        },
+        "windows": {},
+        "pause_max_weeks": null,
+        "handoff": [],
+        "stale_pages": []
+      },
+      "source": "carried from earlier version",
+      "reason": "kept from the live version"
+    },
+    {
+      "key": "signoff",
+      "value": "Asante, Kilima Home Care",
+      "source": "carried from earlier version",
+      "reason": "kept from the live version"
+    }
+  ],
+  "change": null,
+  "desk_rules": {
+    "signoff": "Asante, Kilima Home Care",
+    "tone": "short",
+    "currency": "KES",
+    "remedies": {
+      "missing": {
+        "source": {
+          "person": "wanjiru",
+          "quote": "The delivery fee is only refunded when the whole parcel is lost."
+        },
+        "remedy": "refund",
+        "basis": "item_price"
+      }
+    },
+    "approvals": [
+      {
+        "applies_to": "money",
+        "issue": null,
+        "threshold_cents": 2000000,
+        "inclusive": true,
+        "approver": "wanjiru",
+        "channel": "#finance-approvals",
+        "source": {
+          "person": "wanjiru",
+          "quote": "Any refund or credit of KES 20,000 or more needs my approval in #finance-approvals before money moves."
+        }
+      }
+    ],
+    "cutoffs": {
+      "timezone": null,
+      "after": null,
+      "by_day": {
+        "Mon": {
+          "day": "Mon",
+          "time": "10:00",
+          "source": {
+            "person": "model reading of the answers",
+            "quote": null
+          }
+        }
+      }
+    },
+    "windows": {},
+    "pause_max_weeks": null,
+    "handoff": [],
+    "stale_pages": []
+  },
+  "unconsumed": [
+    {
+      "person": "wanjiru",
+      "kinds": [
+        "remedy"
+      ],
+      "sentence": "Refunds go back the way the customer paid: M-Pesa to the number that paid, card to the card."
+    },
+    {
+      "person": "wanjiru",
+      "kinds": [
+        "remedy"
+      ],
+      "sentence": "Refund what they actually paid for the units affected, which is the unit price less the order's promo discount."
+    },
+    {
+      "person": "wanjiru",
+      "kinds": [
+        "deadline"
+      ],
+      "sentence": "Finance closes the books every Monday at 10:00."
+    },
+    {
+      "person": "kevin",
+      "kinds": [
+        "remedy"
+      ],
+      "sentence": "Never refund money to a business account: issue a credit note with payments_issue_credit, kind credit_note, for the same amount."
+    },
+    {
+      "person": "policy",
+      "kinds": [
+        "duration"
+      ],
+      "sentence": "{\"page\":{\"title\":\"Returns\",\"updated\":\"2025-06-01\",\"text\":\"You can return unopened items within 7 days of delivery."
+    },
+    {
+      "person": "policy",
+      "kinds": [
+        "deadline",
+        "duration"
+      ],
+      "sentence": "{\"page\":{\"title\":\"Delivery\",\"updated\":\"2026-09-10\",\"text\":\"Nairobi orders placed before 14:00 are dispatched the same day; other counties take 2 to 4 days."
+    },
+    {
+      "person": "policy",
+      "kinds": [
+        "remedy"
+      ],
+      "sentence": "The delivery fee is not refundable.\"}}"
+    },
+    {
+      "person": "policy",
+      "kinds": [
+        "duration"
+      ],
+      "sentence": "{\"page\":{\"title\":\"Warranty\",\"updated\":\"2026-01-15\",\"text\":\"Electronics and appliances carry the manufacturer's warranty shown on the product page (6 to 24 months)."
+    }
+  ]
+}
