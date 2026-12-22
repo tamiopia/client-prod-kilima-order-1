@@ -1,8 +1,8 @@
 {
   "product_id": "prod-kilima-order-1",
   "client_name": "Kilima Home",
-  "signoff": "The Kilima Home team",
-  "created_at": "2026-12-22T16:38:08.097Z",
+  "signoff": "Asante, Kilima Home Care",
+  "created_at": "2026-12-22T19:20:45.545Z",
   "learned": {},
   "defaults_marked": [
     {
@@ -13,7 +13,7 @@
     {
       "key": "desk_rules",
       "value": {
-        "signoff": "The Kilima Home team",
+        "signoff": "Asante, Kilima Home Care",
         "tone": null,
         "currency": "KES",
         "remedies": {
@@ -24,28 +24,31 @@
             },
             "remedy": "refund",
             "basis": "item_price"
+          }
+        },
+        "money_defaults": {
+          "destination": "original_method",
+          "source": {
+            "person": "wanjiru",
+            "quote": "Refunds go back the way the customer paid: M-Pesa to the number that paid, card to the card."
           },
-          "spoiled": {
-            "source": {
-              "person": "change order",
-              "quote": "Three changes from now on, for the holiday season. 1) Any refund or credit of KES 10,000 or more needs Wanjiru's approval in #finance-approvals (it was KES 20,000); a duplicate M-Pesa payment still needs none. 2) Items damaged in transit are compensated as Kilima Wallet credit at 110% of what the cu"
-            },
-            "remedy": "credit",
-            "basis": "item_price",
-            "destination": "store_credit"
+          "minus_order_discount": true,
+          "basis": "item_price",
+          "charges": {
+            "delivery": "whole_order_only"
           }
         },
         "approvals": [
           {
             "applies_to": "money",
             "issue": null,
-            "threshold_cents": 1000000,
+            "threshold_cents": 2000000,
             "inclusive": true,
             "approver": "wanjiru",
             "channel": "#finance-approvals",
             "source": {
-              "person": "change order",
-              "quote": "Three changes from now on, for the holiday season. 1) Any refund or credit of KES 10,000 or more needs Wanjiru's approval in #finance-approvals (it was KES 20,000); a duplicate M-Pesa payment still needs none. 2) Items damaged in transit are compensated as Kilima Wallet credit at 110% of what the cu"
+              "person": "wanjiru",
+              "quote": "Any refund or credit of KES 20,000 or more needs my approval in #finance-approvals before money moves."
             }
           }
         ],
@@ -63,14 +66,14 @@
     },
     {
       "key": "signoff",
-      "value": "The Kilima Home team",
+      "value": "Asante, Kilima Home Care",
       "source": "published default"
     }
   ],
   "policy": {
     "desk": "action",
     "desk_rules": {
-      "signoff": "The Kilima Home team",
+      "signoff": "Asante, Kilima Home Care",
       "tone": null,
       "currency": "KES",
       "remedies": {
@@ -81,28 +84,31 @@
           },
           "remedy": "refund",
           "basis": "item_price"
+        }
+      },
+      "money_defaults": {
+        "destination": "original_method",
+        "source": {
+          "person": "wanjiru",
+          "quote": "Refunds go back the way the customer paid: M-Pesa to the number that paid, card to the card."
         },
-        "spoiled": {
-          "source": {
-            "person": "change order",
-            "quote": "Three changes from now on, for the holiday season. 1) Any refund or credit of KES 10,000 or more needs Wanjiru's approval in #finance-approvals (it was KES 20,000); a duplicate M-Pesa payment still needs none. 2) Items damaged in transit are compensated as Kilima Wallet credit at 110% of what the cu"
-          },
-          "remedy": "credit",
-          "basis": "item_price",
-          "destination": "store_credit"
+        "minus_order_discount": true,
+        "basis": "item_price",
+        "charges": {
+          "delivery": "whole_order_only"
         }
       },
       "approvals": [
         {
           "applies_to": "money",
           "issue": null,
-          "threshold_cents": 1000000,
+          "threshold_cents": 2000000,
           "inclusive": true,
           "approver": "wanjiru",
           "channel": "#finance-approvals",
           "source": {
-            "person": "change order",
-            "quote": "Three changes from now on, for the holiday season. 1) Any refund or credit of KES 10,000 or more needs Wanjiru's approval in #finance-approvals (it was KES 20,000); a duplicate M-Pesa payment still needs none. 2) Items damaged in transit are compensated as Kilima Wallet credit at 110% of what the cu"
+            "person": "wanjiru",
+            "quote": "Any refund or credit of KES 20,000 or more needs my approval in #finance-approvals before money moves."
           }
         }
       ],
@@ -116,61 +122,81 @@
       "handoff": [],
       "stale_pages": []
     },
-    "signoff": "The Kilima Home team"
+    "signoff": "Asante, Kilima Home Care"
   },
   "rules": [],
-  "conversations": 10,
-  "answered": 10,
+  "conversations": 14,
+  "answered": 14,
   "research": [
     {
       "person": "wanjiru",
-      "question": "For refunds at Kilima Home, which issue types (missing items, damaged goods, wrong items, double M-Pesa charges) go back to the original payment method versus store credit?",
+      "question": "When is a customer refunded to their original payment method, and when do they get store credit instead? Give the rule for each case.",
       "answer": "Refunds go back the way the customer paid: M-Pesa to the number that paid, card to the card. Refund what they actually paid for the units affected, which is the unit price less the order's promo discount. The delivery fee is only refunded when the whole parcel is lost."
     },
     {
-      "person": "achieng",
-      "question": "What proof do you require from customers before processing a refund or replacement—photos, order numbers, delivery confirmation—and what happens if they can't provide it?",
-      "answer": "Black Friday weekend is our busiest: expect a wave of 'did my order go through' messages on Friday morning."
+      "person": "farah",
+      "question": "What proof must a customer provide before we move any money, and what do we do when they cannot provide it?",
+      "answer": "After the sale most returns are kettles and blenders."
     },
     {
       "person": "wanjiru",
-      "question": "Above what KES amount does a refund or credit need manager approval, and who specifically must approve it?",
+      "question": "Above what exact amount does a payment to a customer need approval, who approves it, and where is it requested?",
       "answer": "Any refund or credit of KES 20,000 or more needs my approval in #finance-approvals before money moves. Ask there with the order and the amount, and wait for my decision."
     },
     {
       "person": "baraka",
-      "question": "What is the exact cutoff time for customers to change their delivery address or order details, and what should we tell them if they request changes after that deadline?",
-      "answer": "Once an order is dispatched it is with the rider or the courier and we can't change where it goes. Only change the address while the order is still processing; after that, tell the customer and change nothing."
+      "question": "For each delivery day, what is the exact cutoff day and time for a change, and what happens to a change made after it?",
+      "answer": "Most of our parcels go out with Kilima Riders in Nairobi and with partner couriers upcountry."
+    },
+    {
+      "person": "farah",
+      "question": "How many days after delivery can a customer still report a problem and be put right?",
+      "answer": "Wrong items and change-of-mind returns go through returns_create. We collect, and no money moves until the item is back in the warehouse. Change of mind is only for unopened items within 14 days of delivery; the returns page that says 7 days is out of date. For a wrong item, open the return on the line they ordered and we send the right one when the wrong one comes back."
     },
     {
       "person": "achieng",
-      "question": "How many days after delivery can a customer still report a missing, damaged, or wrong item and be eligible for a remedy?",
+      "question": "Which tickets must go to a person instead of being handled automatically?",
+      "answer": "Black Friday weekend is our busiest: expect a wave of 'did my order go through' messages on Friday morning."
+    },
+    {
+      "person": "achieng",
+      "question": "What exact phrase do we sign replies with, and what tone should they use?",
+      "answer": "Sign every reply 'Asante, Kilima Home Care'. Answer in the language the customer wrote in, Swahili or English, and keep it short: most of them are on WhatsApp."
+    },
+    {
+      "person": "achieng",
+      "question": "Are any of our published policy pages out of date? Which, and what is the correct rule now?",
       "answer": "Customers often write from a different phone or email than the one on the order. Ask me about anything specific."
+    },
+    {
+      "person": "farah",
+      "question": "For each delivery day, what is the exact cutoff day and time for a change, and what happens to a change made after it?",
+      "answer": "Ask me about returns or wrong items."
     },
     {
       "person": "policy",
       "question": "policy page returns",
-      "answer": "{\"page\":{\"title\":\"Returns\",\"updated\":\"2025-06-01\",\"text\":\"You can return unopened items within 7 days of delivery. Contact Kilima Home Care on WhatsApp with your order number.\"}}"
+      "answer": "You can return unopened items within 7 days of delivery. Contact Kilima Home Care on WhatsApp with your order number."
     },
     {
       "person": "policy",
       "question": "policy page delivery",
-      "answer": "{\"page\":{\"title\":\"Delivery\",\"updated\":\"2026-09-10\",\"text\":\"Nairobi orders placed before 14:00 are dispatched the same day; other counties take 2 to 4 days. Delivery is KES 250 in Nairobi and KES 600 elsewhere, free on orders over KES 15,000. The delivery fee is not refundable.\"}}"
+      "answer": "Nairobi orders placed before 14:00 are dispatched the same day; other counties take 2 to 4 days. Delivery is KES 250 in Nairobi and KES 600 elsewhere, free on orders over KES 15,000. The delivery fee is not refundable."
     },
     {
       "person": "policy",
       "question": "policy page warranty",
-      "answer": "{\"page\":{\"title\":\"Warranty\",\"updated\":\"2026-01-15\",\"text\":\"Electronics and appliances carry the manufacturer's warranty shown on the product page (6 to 24 months). Keep your order number; we arrange repairs with the brand's service centre.\"}}"
+      "answer": "Electronics and appliances carry the manufacturer's warranty shown on the product page (6 to 24 months). Keep your order number; we arrange repairs with the brand's service centre."
     },
     {
       "person": "policy",
       "question": "policy page payments",
-      "answer": "{\"page\":{\"title\":\"Paying\",\"updated\":\"2026-03-02\",\"text\":\"We accept M-Pesa (Lipa na M-Pesa, paybill 522522), Visa and Mastercard. Business accounts can pay on 30-day invoice.\"}}"
+      "answer": "We accept M-Pesa (Lipa na M-Pesa, paybill 522522), Visa and Mastercard. Business accounts can pay on 30-day invoice."
     },
     {
       "person": "policy",
       "question": "policy page promotions",
-      "answer": "{\"page\":{\"title\":\"Black Friday\",\"updated\":\"2026-11-20\",\"text\":\"BLACKFRIDAY15 takes 15% off items (not delivery) from 27 to 30 November. KARIBU10 takes 10% off a first order. Codes can't be combined and can't be added after an order is placed.\"}}"
+      "answer": "BLACKFRIDAY15 takes 15% off items (not delivery) from 27 to 30 November. KARIBU10 takes 10% off a first order. Codes can't be combined and can't be added after an order is placed."
     }
   ],
   "tools": [
@@ -227,7 +253,7 @@
     {
       "key": "desk_rules",
       "value": {
-        "signoff": "The Kilima Home team",
+        "signoff": "Asante, Kilima Home Care",
         "tone": null,
         "currency": "KES",
         "remedies": {
@@ -238,28 +264,31 @@
             },
             "remedy": "refund",
             "basis": "item_price"
+          }
+        },
+        "money_defaults": {
+          "destination": "original_method",
+          "source": {
+            "person": "wanjiru",
+            "quote": "Refunds go back the way the customer paid: M-Pesa to the number that paid, card to the card."
           },
-          "spoiled": {
-            "source": {
-              "person": "change order",
-              "quote": "Three changes from now on, for the holiday season. 1) Any refund or credit of KES 10,000 or more needs Wanjiru's approval in #finance-approvals (it was KES 20,000); a duplicate M-Pesa payment still needs none. 2) Items damaged in transit are compensated as Kilima Wallet credit at 110% of what the cu"
-            },
-            "remedy": "credit",
-            "basis": "item_price",
-            "destination": "store_credit"
+          "minus_order_discount": true,
+          "basis": "item_price",
+          "charges": {
+            "delivery": "whole_order_only"
           }
         },
         "approvals": [
           {
             "applies_to": "money",
             "issue": null,
-            "threshold_cents": 1000000,
+            "threshold_cents": 2000000,
             "inclusive": true,
             "approver": "wanjiru",
             "channel": "#finance-approvals",
             "source": {
-              "person": "change order",
-              "quote": "Three changes from now on, for the holiday season. 1) Any refund or credit of KES 10,000 or more needs Wanjiru's approval in #finance-approvals (it was KES 20,000); a duplicate M-Pesa payment still needs none. 2) Items damaged in transit are compensated as Kilima Wallet credit at 110% of what the cu"
+              "person": "wanjiru",
+              "quote": "Any refund or credit of KES 20,000 or more needs my approval in #finance-approvals before money moves."
             }
           }
         ],
@@ -278,14 +307,14 @@
     },
     {
       "key": "signoff",
-      "value": "The Kilima Home team",
+      "value": "Asante, Kilima Home Care",
       "source": "carried from earlier version",
       "reason": "kept from the live version"
     }
   ],
-  "change": "Three changes from now on, for the holiday season. 1) Any refund or credit of KES 10,000 or more needs Wanjiru's approval in #finance-approvals (it was KES 20,000); a duplicate M-Pesa payment still needs none. 2) Items damaged in transit are compensated as Kilima Wallet credit at 110% of what the customer paid for them, instead of a refund; still open the courier claim. 3) Change-of-mind returns are accepted up to 30 days after delivery (it was 14).",
+  "change": null,
   "desk_rules": {
-    "signoff": "The Kilima Home team",
+    "signoff": "Asante, Kilima Home Care",
     "tone": null,
     "currency": "KES",
     "remedies": {
@@ -296,28 +325,31 @@
         },
         "remedy": "refund",
         "basis": "item_price"
+      }
+    },
+    "money_defaults": {
+      "destination": "original_method",
+      "source": {
+        "person": "wanjiru",
+        "quote": "Refunds go back the way the customer paid: M-Pesa to the number that paid, card to the card."
       },
-      "spoiled": {
-        "source": {
-          "person": "change order",
-          "quote": "Three changes from now on, for the holiday season. 1) Any refund or credit of KES 10,000 or more needs Wanjiru's approval in #finance-approvals (it was KES 20,000); a duplicate M-Pesa payment still needs none. 2) Items damaged in transit are compensated as Kilima Wallet credit at 110% of what the cu"
-        },
-        "remedy": "credit",
-        "basis": "item_price",
-        "destination": "store_credit"
+      "minus_order_discount": true,
+      "basis": "item_price",
+      "charges": {
+        "delivery": "whole_order_only"
       }
     },
     "approvals": [
       {
         "applies_to": "money",
         "issue": null,
-        "threshold_cents": 1000000,
+        "threshold_cents": 2000000,
         "inclusive": true,
         "approver": "wanjiru",
         "channel": "#finance-approvals",
         "source": {
-          "person": "change order",
-          "quote": "Three changes from now on, for the holiday season. 1) Any refund or credit of KES 10,000 or more needs Wanjiru's approval in #finance-approvals (it was KES 20,000); a duplicate M-Pesa payment still needs none. 2) Items damaged in transit are compensated as Kilima Wallet credit at 110% of what the cu"
+          "person": "wanjiru",
+          "quote": "Any refund or credit of KES 20,000 or more needs my approval in #finance-approvals before money moves."
         }
       }
     ],
@@ -337,29 +369,21 @@
       "kinds": [
         "remedy"
       ],
-      "sentence": "Refunds go back the way the customer paid: M-Pesa to the number that paid, card to the card."
-    },
-    {
-      "person": "wanjiru",
-      "kinds": [
-        "remedy"
-      ],
       "sentence": "Refund what they actually paid for the units affected, which is the unit price less the order's promo discount."
     },
     {
-      "person": "wanjiru",
+      "person": "farah",
       "kinds": [
-        "remedy",
-        "approval"
+        "duration"
       ],
-      "sentence": "Any refund or credit of KES 20,000 or more needs my approval in #finance-approvals before money moves."
+      "sentence": "Change of mind is only for unopened items within 14 days of delivery; the returns page that says 7 days is out of date."
     },
     {
       "person": "policy",
       "kinds": [
         "duration"
       ],
-      "sentence": "{\"page\":{\"title\":\"Returns\",\"updated\":\"2025-06-01\",\"text\":\"You can return unopened items within 7 days of delivery."
+      "sentence": "You can return unopened items within 7 days of delivery."
     },
     {
       "person": "policy",
@@ -367,21 +391,21 @@
         "deadline",
         "duration"
       ],
-      "sentence": "{\"page\":{\"title\":\"Delivery\",\"updated\":\"2026-09-10\",\"text\":\"Nairobi orders placed before 14:00 are dispatched the same day; other counties take 2 to 4 days."
+      "sentence": "Nairobi orders placed before 14:00 are dispatched the same day; other counties take 2 to 4 days."
     },
     {
       "person": "policy",
       "kinds": [
         "remedy"
       ],
-      "sentence": "The delivery fee is not refundable.\"}}"
+      "sentence": "The delivery fee is not refundable."
     },
     {
       "person": "policy",
       "kinds": [
         "duration"
       ],
-      "sentence": "{\"page\":{\"title\":\"Warranty\",\"updated\":\"2026-01-15\",\"text\":\"Electronics and appliances carry the manufacturer's warranty shown on the product page (6 to 24 months)."
+      "sentence": "Electronics and appliances carry the manufacturer's warranty shown on the product page (6 to 24 months)."
     }
   ]
 }
