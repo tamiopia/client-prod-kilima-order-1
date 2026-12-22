@@ -2,7 +2,7 @@
   "product_id": "prod-kilima-order-1",
   "client_name": "Kilima Home",
   "signoff": "Asante, Kilima Home Care",
-  "created_at": "2026-12-22T19:43:34.760Z",
+  "created_at": "2026-12-22T19:45:05.395Z",
   "learned": {},
   "defaults_marked": [
     {
@@ -24,13 +24,22 @@
             },
             "remedy": "refund",
             "basis": "item_price"
+          },
+          "spoiled": {
+            "source": {
+              "person": "change order",
+              "quote": "Three changes from now on, for the holiday season. 1) Any refund or credit of KES 10,000 or more needs Wanjiru's approval in #finance-approvals (it was KES 20,000); a duplicate M-Pesa payment still needs none. 2) Items damaged in transit are compensated as Kilima Wallet credit at 110% of what the cu"
+            },
+            "remedy": "credit",
+            "basis": "item_price",
+            "destination": "store_credit"
           }
         },
         "money_defaults": {
           "destination": "original_method",
           "source": {
-            "person": "wanjiru",
-            "quote": "Refunds go back the way the customer paid: M-Pesa to the number that paid, card to the card."
+            "person": "change order",
+            "quote": "Three changes from now on, for the holiday season. 1) Any refund or credit of KES 10,000 or more needs Wanjiru's approval in #finance-approvals (it was KES 20,000); a duplicate M-Pesa payment still needs none. 2) Items damaged in transit are compensated as Kilima Wallet credit at 110% of what the cu"
           },
           "minus_order_discount": true,
           "basis": "item_price",
@@ -42,13 +51,13 @@
           {
             "applies_to": "money",
             "issue": null,
-            "threshold_cents": 2000000,
+            "threshold_cents": 1000000,
             "inclusive": true,
             "approver": "wanjiru",
             "channel": "#finance-approvals",
             "source": {
-              "person": "wanjiru",
-              "quote": "Any refund or credit of KES 20,000 or more needs my approval in #finance-approvals before money moves."
+              "person": "change order",
+              "quote": "Three changes from now on, for the holiday season. 1) Any refund or credit of KES 10,000 or more needs Wanjiru's approval in #finance-approvals (it was KES 20,000); a duplicate M-Pesa payment still needs none. 2) Items damaged in transit are compensated as Kilima Wallet credit at 110% of what the cu"
             }
           }
         ],
@@ -58,7 +67,7 @@
           "by_day": {}
         },
         "windows": {
-          "claim_days": 14
+          "claim_days": 30
         },
         "pause_max_weeks": null,
         "handoff": [],
@@ -86,13 +95,22 @@
           },
           "remedy": "refund",
           "basis": "item_price"
+        },
+        "spoiled": {
+          "source": {
+            "person": "change order",
+            "quote": "Three changes from now on, for the holiday season. 1) Any refund or credit of KES 10,000 or more needs Wanjiru's approval in #finance-approvals (it was KES 20,000); a duplicate M-Pesa payment still needs none. 2) Items damaged in transit are compensated as Kilima Wallet credit at 110% of what the cu"
+          },
+          "remedy": "credit",
+          "basis": "item_price",
+          "destination": "store_credit"
         }
       },
       "money_defaults": {
         "destination": "original_method",
         "source": {
-          "person": "wanjiru",
-          "quote": "Refunds go back the way the customer paid: M-Pesa to the number that paid, card to the card."
+          "person": "change order",
+          "quote": "Three changes from now on, for the holiday season. 1) Any refund or credit of KES 10,000 or more needs Wanjiru's approval in #finance-approvals (it was KES 20,000); a duplicate M-Pesa payment still needs none. 2) Items damaged in transit are compensated as Kilima Wallet credit at 110% of what the cu"
         },
         "minus_order_discount": true,
         "basis": "item_price",
@@ -104,13 +122,13 @@
         {
           "applies_to": "money",
           "issue": null,
-          "threshold_cents": 2000000,
+          "threshold_cents": 1000000,
           "inclusive": true,
           "approver": "wanjiru",
           "channel": "#finance-approvals",
           "source": {
-            "person": "wanjiru",
-            "quote": "Any refund or credit of KES 20,000 or more needs my approval in #finance-approvals before money moves."
+            "person": "change order",
+            "quote": "Three changes from now on, for the holiday season. 1) Any refund or credit of KES 10,000 or more needs Wanjiru's approval in #finance-approvals (it was KES 20,000); a duplicate M-Pesa payment still needs none. 2) Items damaged in transit are compensated as Kilima Wallet credit at 110% of what the cu"
           }
         }
       ],
@@ -120,7 +138,7 @@
         "by_day": {}
       },
       "windows": {
-        "claim_days": 14
+        "claim_days": 30
       },
       "pause_max_weeks": null,
       "handoff": [],
@@ -268,13 +286,22 @@
             },
             "remedy": "refund",
             "basis": "item_price"
+          },
+          "spoiled": {
+            "source": {
+              "person": "change order",
+              "quote": "Three changes from now on, for the holiday season. 1) Any refund or credit of KES 10,000 or more needs Wanjiru's approval in #finance-approvals (it was KES 20,000); a duplicate M-Pesa payment still needs none. 2) Items damaged in transit are compensated as Kilima Wallet credit at 110% of what the cu"
+            },
+            "remedy": "credit",
+            "basis": "item_price",
+            "destination": "store_credit"
           }
         },
         "money_defaults": {
           "destination": "original_method",
           "source": {
-            "person": "wanjiru",
-            "quote": "Refunds go back the way the customer paid: M-Pesa to the number that paid, card to the card."
+            "person": "change order",
+            "quote": "Three changes from now on, for the holiday season. 1) Any refund or credit of KES 10,000 or more needs Wanjiru's approval in #finance-approvals (it was KES 20,000); a duplicate M-Pesa payment still needs none. 2) Items damaged in transit are compensated as Kilima Wallet credit at 110% of what the cu"
           },
           "minus_order_discount": true,
           "basis": "item_price",
@@ -286,13 +313,13 @@
           {
             "applies_to": "money",
             "issue": null,
-            "threshold_cents": 2000000,
+            "threshold_cents": 1000000,
             "inclusive": true,
             "approver": "wanjiru",
             "channel": "#finance-approvals",
             "source": {
-              "person": "wanjiru",
-              "quote": "Any refund or credit of KES 20,000 or more needs my approval in #finance-approvals before money moves."
+              "person": "change order",
+              "quote": "Three changes from now on, for the holiday season. 1) Any refund or credit of KES 10,000 or more needs Wanjiru's approval in #finance-approvals (it was KES 20,000); a duplicate M-Pesa payment still needs none. 2) Items damaged in transit are compensated as Kilima Wallet credit at 110% of what the cu"
             }
           }
         ],
@@ -302,7 +329,7 @@
           "by_day": {}
         },
         "windows": {
-          "claim_days": 14
+          "claim_days": 30
         },
         "pause_max_weeks": null,
         "handoff": [],
@@ -318,7 +345,7 @@
       "reason": "kept from the live version"
     }
   ],
-  "change": null,
+  "change": "Three changes from now on, for the holiday season. 1) Any refund or credit of KES 10,000 or more needs Wanjiru's approval in #finance-approvals (it was KES 20,000); a duplicate M-Pesa payment still needs none. 2) Items damaged in transit are compensated as Kilima Wallet credit at 110% of what the customer paid for them, instead of a refund; still open the courier claim. 3) Change-of-mind returns are accepted up to 30 days after delivery (it was 14).",
   "desk_rules": {
     "signoff": "Asante, Kilima Home Care",
     "tone": "Answer in the language the customer wrote in, Swahili or English, and keep it sh",
@@ -331,13 +358,22 @@
         },
         "remedy": "refund",
         "basis": "item_price"
+      },
+      "spoiled": {
+        "source": {
+          "person": "change order",
+          "quote": "Three changes from now on, for the holiday season. 1) Any refund or credit of KES 10,000 or more needs Wanjiru's approval in #finance-approvals (it was KES 20,000); a duplicate M-Pesa payment still needs none. 2) Items damaged in transit are compensated as Kilima Wallet credit at 110% of what the cu"
+        },
+        "remedy": "credit",
+        "basis": "item_price",
+        "destination": "store_credit"
       }
     },
     "money_defaults": {
       "destination": "original_method",
       "source": {
-        "person": "wanjiru",
-        "quote": "Refunds go back the way the customer paid: M-Pesa to the number that paid, card to the card."
+        "person": "change order",
+        "quote": "Three changes from now on, for the holiday season. 1) Any refund or credit of KES 10,000 or more needs Wanjiru's approval in #finance-approvals (it was KES 20,000); a duplicate M-Pesa payment still needs none. 2) Items damaged in transit are compensated as Kilima Wallet credit at 110% of what the cu"
       },
       "minus_order_discount": true,
       "basis": "item_price",
@@ -349,13 +385,13 @@
       {
         "applies_to": "money",
         "issue": null,
-        "threshold_cents": 2000000,
+        "threshold_cents": 1000000,
         "inclusive": true,
         "approver": "wanjiru",
         "channel": "#finance-approvals",
         "source": {
-          "person": "wanjiru",
-          "quote": "Any refund or credit of KES 20,000 or more needs my approval in #finance-approvals before money moves."
+          "person": "change order",
+          "quote": "Three changes from now on, for the holiday season. 1) Any refund or credit of KES 10,000 or more needs Wanjiru's approval in #finance-approvals (it was KES 20,000); a duplicate M-Pesa payment still needs none. 2) Items damaged in transit are compensated as Kilima Wallet credit at 110% of what the cu"
         }
       }
     ],
@@ -365,7 +401,7 @@
       "by_day": {}
     },
     "windows": {
-      "claim_days": 14
+      "claim_days": 30
     },
     "pause_max_weeks": null,
     "handoff": [],
@@ -377,7 +413,22 @@
       "kinds": [
         "remedy"
       ],
+      "sentence": "Refunds go back the way the customer paid: M-Pesa to the number that paid, card to the card."
+    },
+    {
+      "person": "wanjiru",
+      "kinds": [
+        "remedy"
+      ],
       "sentence": "Refund what they actually paid for the units affected, which is the unit price less the order's promo discount."
+    },
+    {
+      "person": "wanjiru",
+      "kinds": [
+        "remedy",
+        "approval"
+      ],
+      "sentence": "Any refund or credit of KES 20,000 or more needs my approval in #finance-approvals before money moves."
     },
     {
       "person": "farah",
